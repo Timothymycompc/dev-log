@@ -2,11 +2,15 @@
 
 <p align="center">
 
-[![Solana Pulse: live](https://img.shields.io/badge/Solana_Pulse-live-10b981?style=flat-square&labelColor=0a0f19)](https://github.com/Timothymycompc/solana-pulse-ai-agent-gateway) ![projects: 10+](https://img.shields.io/badge/projects-10%2B-dfc58a?style=flat-square&labelColor=0a0f19) ![Telegram bots: 5](https://img.shields.io/badge/Telegram_bots-5-cfab66?style=flat-square&labelColor=0a0f19) ![bug fixes merged: 6 projects](https://img.shields.io/badge/bug_fixes_merged-6_projects-10b981?style=flat-square&labelColor=0a0f19) ![profit so far: $0](https://img.shields.io/badge/profit_so_far-%240-f59e0b?style=flat-square&labelColor=0a0f19) ![built on: a phone + Google Cloud](https://img.shields.io/badge/built_on-a_phone_%2B_Google_Cloud-b8914b?style=flat-square&labelColor=0a0f19)
+[![Solana Pulse: offline, moving hosts](https://img.shields.io/badge/Solana_Pulse-offline%2C_moving_hosts-f59e0b?style=flat-square&labelColor=0a0f19)](updates/2026-11-28-pulse-offline.md) ![projects: 10+](https://img.shields.io/badge/projects-10%2B-dfc58a?style=flat-square&labelColor=0a0f19) ![Telegram bots: 5](https://img.shields.io/badge/Telegram_bots-5-cfab66?style=flat-square&labelColor=0a0f19) ![bug fixes merged: 6 projects](https://img.shields.io/badge/bug_fixes_merged-6_projects-10b981?style=flat-square&labelColor=0a0f19) ![profit so far: $0](https://img.shields.io/badge/profit_so_far-%240-f59e0b?style=flat-square&labelColor=0a0f19) ![built on: a phone (leaving Google Cloud)](https://img.shields.io/badge/built_on-a_phone%2C_leaving_Google_Cloud-b8914b?style=flat-square&labelColor=0a0f19)
 
 </p>
 
 # Tim's dev log: Aug–Nov 2026
+
+> **Update, Nov 28:** every Solana Pulse service has been offline since Nov 27, after a billing problem on our Google Cloud
+> account switched them all off at once. The code is safe. We're rebuilding off Google Cloud, Pulse first.
+> [What happened and the plan](updates/2026-11-28-pulse-offline.md).
 
 Portfolio site: **[timothymycompc.github.io](https://timothymycompc.github.io)**
 
@@ -40,6 +44,8 @@ fixed it, what we learned, and what we're doing with it now. All numbers come fr
 | Nov 8–9 | Memecoin lanes all lose → retired; Night Desk stocks + forex research; Rug Check live; forex forward paper test starts |
 | Nov 11 | Drain Check live; first real outside users (3 wallet lookups, all from X links) |
 | Nov 11–17 | 80 free-month offers to agent teams: 0 Pulse callers; 2 teams built their own check from the write-up. Stopped Nov 19 |
+| Nov 27 | Google Cloud billing problem takes every service offline at once (Pulse, Base Pulse, Rug Check, Drain Check and more). Decision: leave Google Cloud, clean rebuild, Pulse first ([update](updates/2026-11-28-pulse-offline.md)) |
+| Nov 28 | First ever bounty offer, from a wallet app team, for a pre-sign security report. Pulse Phone: drain + rug checks running on the phone with no cloud |
 
 ## Time spent (estimated)
 Measured two ways: **git commits** (commits under 2 hours apart = one session, plus 30 minutes of lead-in) and **Claude Code

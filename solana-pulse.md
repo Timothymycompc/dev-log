@@ -49,7 +49,11 @@ Built in spare time, about 80% of it on a phone (Pixel, Termux + Debian), with C
 | Developing on a phone: headless browsers crash, the full test suite reset the terminal | Videos rendered natively in Termux or in Google Cloud Build; full test runs in the cloud, single test files on the phone |
 
 ## Now
-Pulse is live and in upkeep. Developer outreach (bug reports, team offers) is stopped. Effort has moved to the one thing real
+**Nov 28: offline.** Since Nov 27 a billing problem on the Google Cloud account has kept every Pulse service down.
+We're leaving Google Cloud and rebuilding clean on a host with flat billing, Pulse first, with fresh keys
+([the update](updates/2026-11-28-pulse-offline.md)). Until then the drain and rug checks run on the phone.
+
+Before that (Nov 19–26): Pulse was live and in upkeep. Developer outreach (bug reports, team offers) is stopped. Effort has moved to the one thing real
 people have used: Drain Check, reached through links where someone has just been drained (Rug Check, the Telegram bot) and to research
 that uses its tools as the data source (the [trading review](https://github.com/Timothymycompc/trading-review)). Sister project
 **Base Pulse** is the same idea on Base (live since Oct 14; 18k calls, all probes/directories so far).
