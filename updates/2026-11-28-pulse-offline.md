@@ -25,7 +25,7 @@ What we lost is uptime, and every key stored on Google, which will be made fresh
 - Live since early October: 19 tools, x402 payments in USDC on Solana and Base.
 - About 180,000 calls, mostly bots and directory checkers. No confirmed paying customer.
 - **Revenue so far: $0.** One grant application was rejected ("not far enough along").
-- Real impact so far: we found that many Solana apps can't read version 1 transactions, and the fix is now merged in 6 other projects.
+- Real impact so far: we found that many Solana apps can't read version 1 transactions, and the fix is now in 10 other projects. Three more added a check before signing after our reports.
 - This week, a dev team offered me my first ever bounty, for a pre-sign security report.
 
 ## What I learned

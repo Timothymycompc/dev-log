@@ -2,7 +2,7 @@
 
 <p align="center">
 
-[![Solana Pulse: offline, moving hosts](https://img.shields.io/badge/Solana_Pulse-offline%2C_moving_hosts-f59e0b?style=flat-square&labelColor=0a0f19)](updates/2026-11-28-pulse-offline.md) ![projects: 10+](https://img.shields.io/badge/projects-10%2B-dfc58a?style=flat-square&labelColor=0a0f19) ![Telegram bots: 5](https://img.shields.io/badge/Telegram_bots-5-cfab66?style=flat-square&labelColor=0a0f19) ![bug fixes merged: 6 projects](https://img.shields.io/badge/bug_fixes_merged-6_projects-10b981?style=flat-square&labelColor=0a0f19) ![profit so far: $0](https://img.shields.io/badge/profit_so_far-%240-f59e0b?style=flat-square&labelColor=0a0f19) ![built on: a phone (leaving Google Cloud)](https://img.shields.io/badge/built_on-a_phone%2C_leaving_Google_Cloud-b8914b?style=flat-square&labelColor=0a0f19)
+[![Solana Pulse: offline, moving hosts](https://img.shields.io/badge/Solana_Pulse-offline%2C_moving_hosts-f59e0b?style=flat-square&labelColor=0a0f19)](updates/2026-11-28-pulse-offline.md) ![projects: 10+](https://img.shields.io/badge/projects-10%2B-dfc58a?style=flat-square&labelColor=0a0f19) ![Telegram bots: 5](https://img.shields.io/badge/Telegram_bots-5-cfab66?style=flat-square&labelColor=0a0f19) ![bug fixes merged: 13 projects](https://img.shields.io/badge/bug_fixes_merged-13_projects-10b981?style=flat-square&labelColor=0a0f19) ![profit so far: $0](https://img.shields.io/badge/profit_so_far-%240-f59e0b?style=flat-square&labelColor=0a0f19) ![built on: a phone (leaving Google Cloud)](https://img.shields.io/badge/built_on-a_phone%2C_leaving_Google_Cloud-b8914b?style=flat-square&labelColor=0a0f19)
 
 </p>
 
@@ -72,7 +72,7 @@ outside Claude Code (Google AI Studio in August, reading, outreach in apps) isn'
 
 ## Money made so far: $0
 All-time revenue is $1.11, and that was our own test payments. No grant (one rejected), no paid users, no trading profit.
-What it did produce: a live product with a public benchmark, an ecosystem bug found and fixed in 6 other projects, five bots,
+What it did produce: a live product with a public benchmark, an ecosystem bug found and fixed in 10 other projects (13 counting pre-sign checks), five bots,
 a pile of honest research, and the skills to build and run cloud services end to end, starting from almost nothing.
 
 ## What I'd say I learned
@@ -81,7 +81,7 @@ a pile of honest research, and the skills to build and run cloud services end to
 2. **Honest measurement beats big claims.** The benchmark, the track record with misses, and the trading tests that admit failure
    are the most valuable things here.
 3. **Most "wins" are bugs until proven otherwise.** In trading especially.
-4. **Real problems found in real data are worth the most.** The version 1 transaction bug got fixes merged in 6 other projects.
+4. **Real problems found in real data are worth the most.** The version 1 transaction bug got fixes in 10 other projects.
 5. **A phone and a cloud account are enough to build real services.** Heavy work goes to the cloud; the phone runs the show.
 6. **Don't hand the answer to the people you want as customers.** 80 detailed offers got 0 callers; teams copied the
    fix. The only real users came from a link posted right where someone had just been robbed.
